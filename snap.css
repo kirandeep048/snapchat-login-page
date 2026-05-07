@@ -1,0 +1,244 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.main-div-flex{
+    display: flex;
+   
+}
+
+.navbar {
+    display: flex;
+    gap: 150px;
+    border: 1px solid rgba(238, 235, 231, 0.863);
+    width: 100%;
+    height: 70px;
+    top: 0;
+    position: sticky;
+    z-index: 9999;
+    background: white;
+}
+
+.nav-left-end {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding-right: 15px;
+}
+
+.search-bar-main {
+    width: 135px;
+    padding: 12px 10px 14px 40px;
+    border-radius: 18px;
+    background-color: #ededdf;
+    border: none;
+    background-image: url(searchicon.png);
+    background-position: 10px 10px;
+    background-repeat: no-repeat;
+    background-size: 22px;
+}
+
+.search-bar-main::placeholder {
+    padding-left: 5px;
+}
+
+.search-bar-main:active{
+    border: none;
+}
+
+.mainlogo {
+    width: 30px;
+    margin-top: 10px;
+    padding: 5px 13px 7px 14px;
+
+}
+
+.logo {
+    position: relative;
+    display: block;
+    z-index: 1;
+}
+
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: none;
+    z-index: -1;
+
+}
+
+.logo:hover::before {
+    background-color: yellow;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nav-order {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    color: rgba(24, 23, 23, 0.767);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 2px;
+    margin: 0px 80px 0px 80px;
+}
+
+
+.nav-right-end {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.b1 {
+    width: 135px;
+    background-color: black;
+    color: white;
+    padding: 9px;
+    border-radius: 30px;
+    border: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+
+.b2 {
+    width: 95px;
+    background-color: black;
+    color: white;
+    padding: 9px;
+    border-radius: 30px;
+    border: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+.menu {
+    border: none;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.menu:hover {
+    background-color: #c7c3c3;
+}
+
+.mini {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 65px;
+    height: 59px;
+}
+
+.nav-main-content {
+    padding: 5px;
+}
+
+.main-text {
+    font-size: small;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+
+.mini:hover {
+    background-color: rgba(238, 235, 231, 0.863);
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.main-area {
+    width: 37%;
+    border-right: 1px solid rgba(238, 235, 231, 0.863);
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 20px;
+    padding: 100px 0px 50px 55px;
+    top: 72px;
+    position: fixed;
+
+}
+
+
+.main-area-subtext {
+    display: block;
+}
+
+.text1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #6e5b5b;
+    font-size: medium;
+}
+
+.main-area-textbox {
+    width: 403px;
+    border: none;
+    background-color: #ededdf;
+    padding: 13px;
+    border-radius: 5px;
+}
+
+.text {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.text2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #6e5b5b;
+    font-size: medium;
+}
+
+.text-above-input {
+    padding-bottom: 10px;
+}
+
+.main-blue-button{
+    border: none;
+    width: 429px;
+    background-color: #0096e5;
+    padding: 14px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold
+}
+
+
+.text3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #6e5b5b;
+    font-size: small;
+}
+
+
+.main-here{
+    color: #6e5b5b;
+}
+
+.main-text4{
+    color: #6e5b5b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: small;
+}
+
+.menu-img{
+    width: 742px;
+    padding-top: 260px;
+    border-radius: 10px;
+    height: 583px;
+
+
+}
